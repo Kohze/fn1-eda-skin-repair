@@ -13,6 +13,7 @@ version: 'v1'
 date-released: '2026-12-30'
 url: 'https://github.com/Kohze/fn1-eda-skin-repair'
 license: CC-BY-4.0
+doi: '10.5281/zenodo.25811149'
 preferred-citation:
   type: generic
   title: 'Fibronectin EDA inclusion rises early in human skin repair'
@@ -23,3 +24,4 @@ preferred-citation:
       given-names: 'Samuel'
   year: 2026
   url: 'https://github.com/Kohze/fn1-eda-skin-repair/releases/tag/preprint-v1'
+  doi: '10.5281/zenodo.25811149'

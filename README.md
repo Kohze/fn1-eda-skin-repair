@@ -2,7 +2,7 @@
 
 Robin Gounder (Vaionex Corporation) and Samuel Schmidt (Vaionex Corporation and Cornell University)
 
-**[Read the paper (PDF)](Fibronectin%20EDA%20inclusion%20rises%20early%20in%20human%20skin%20repair.pdf)** · [Supplementary information](Fibronectin%20EDA%20inclusion%20rises%20early%20in%20human%20skin%20repair%20-%20Supplementary%20information.pdf) · [Editable manuscript](manuscript/article.tex) · [Build instructions](manuscript/README.md) · [GitHub release](https://github.com/Kohze/fn1-eda-skin-repair/releases/tag/preprint-v1)
+**[Read the paper (PDF)](Fibronectin%20EDA%20inclusion%20rises%20early%20in%20human%20skin%20repair.pdf)** · [Supplementary information](Fibronectin%20EDA%20inclusion%20rises%20early%20in%20human%20skin%20repair%20-%20Supplementary%20information.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25811149) · [Editable manuscript](manuscript/article.tex) · [Build instructions](manuscript/README.md) · [GitHub release](https://github.com/Kohze/fn1-eda-skin-repair/releases/tag/preprint-v1)
 
 ## Abstract
 
