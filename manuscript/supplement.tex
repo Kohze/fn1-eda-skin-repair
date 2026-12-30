@@ -1,0 +1,385 @@
+\input{layout.tex}
+
+\newcommand{\runningtitle}{Fibronectin splicing in human skin}
+
+\newcommand{\papertype}{Supplementary information}
+
+\newcommand{\papertitle}{Fibronectin EDA inclusion rises early\\in human skin repair}
+
+\hypersetup{pdftitle={Fibronectin EDA inclusion rises early in human skin repair (Supplementary information)},pdfauthor={Robin Gounder and Samuel Schmidt},pdfkeywords={fibronectin, alternative splicing, wound healing, skin, RNA sequencing}}
+
+\begin{document}
+
+\frontmatter
+
+\tophead{Contents}
+
+\noindent\hyperlink{section-1}{1  Sample selection and depth}\dotfill\pageref{sec:1}\par
+
+\noindent\hyperlink{section-2}{2  How the junctions were counted}\dotfill\pageref{sec:2}\par
+
+\noindent\hyperlink{section-3}{3  Sensitivity to measurement and eligibility}\dotfill\pageref{sec:3}\par
+
+\noindent\hyperlink{section-4}{4  Six-week response and exon ranking}\dotfill\pageref{sec:4}\par
+
+\noindent\hyperlink{section-5}{5  Testing the technical explanation}\dotfill\pageref{sec:5}\par
+
+\noindent\hyperlink{section-6}{6  Model specification and falsification tests}\dotfill\pageref{sec:6}\par
+
+\noindent\hyperlink{section-7}{7  Other human cohorts and cell experiments}\dotfill\pageref{sec:7}\par
+
+\noindent\hyperlink{section-8}{8  Counting uncertainty for individual burn patients}\dotfill\pageref{sec:8}\par
+
+\noindent\hyperlink{section-9}{9  Early changes in inclusion and skipping}\dotfill\pageref{sec:9}\par
+
+\noindent\hyperlink{section-10}{10  Limits on the possible combinations of exons}\dotfill\pageref{sec:10}\par
+
+\noindent\hyperlink{section-11}{11  Could two fixed sources account for the early changes?}\dotfill\pageref{sec:11}\par
+
+\subhead{Guide to the analyses}
+
+Sections 1–3 describe who contributed to each comparison and how read depth affected eligibility. Sections 4–6 examine the six-week sequencing discrepancy. Section 7 covers the additional cohorts and cell experiments. Sections 8–11 assess uncertainty in individual measurements and the assumptions needed to interpret the two exons together.
+
+The four supplementary figures and seven tables appear alongside the relevant analyses. References are numbered separately from those in the article.
+
+\clearpage
+
+\hypertarget{section-1}{}\tophead{1\quad Sample selection and depth}\label{sec:1}
+
+\subhead{Criteria for directional replication}
+
+The six-week analysis led us to select EDA. For the separate lower-leg time course we required all five people to qualify at day 7, increases at both boundaries in at least four, and a positive mean that remained positive after omitting each participant in turn. To describe a consistent direction across people we required positive changes in the boundary average for all five. Both criteria were met. This comparison tests direction at a different time point. It cannot establish the six-week magnitude or a difference by keloid history.\par
+
+For burns we required at least 12 eligible pairs at five million fragments per library. We also required a positive mean after omitting each patient in turn, increases at both boundaries in at least 75\% of eligible pairs, and a two-sided sign-test P below 0.05. Only four pairs qualified. We planned the 10- and 20-million analyses before reading the initial burn counts. We added full-library counting after observing the coverage failure. Different patients can qualify at different depths.\par
+
+\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\small\textbf{Table 1 \textbar EDA changes at increasing depth}\par\vspace{3pt}
+
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}\toprule
+
+\textbf{Contrast and depth} & \textbf{Pairs} & \textbf{Positive} & \textbf{Both} & \textbf{Mean} & \textbf{Median}\\\midrule
+
+Day 7, 5 million & 5/5 & 5 & 5 & 42.87 & 40.41\\
+
+Day 7, 10 million & 5/5 & 5 & 5 & 41.79 & 41.11\\
+
+Day 7, 20 million & 5/5 & 5 & 5 & 41.33 & 40.00\\
+
+Day 7, full & 5/5 & 5 & 5 & 41.35 & 41.55\\
+
+Burn, 5 million & 4/16 & 4 & 4 & 49.28 & 47.86\\
+
+Burn, 10 million & 11/16 & 11 & 11 & 44.78 & 43.54\\
+
+Burn, 20 million & 14/16 & 14 & 14 & 43.07 & 45.13\\
+
+Burn, full & 14/16 & 14 & 14 & 42.58 & 42.42\\
+
+\bottomrule\end{tabularx}\par\vspace{3pt}{\raggedright\footnotesize Depth is cumulative per library. Pairs gives the fraction eligible. The next columns count patients with an increase in the boundary average and those with an increase at both boundaries. Mean and median are percentage-point changes in eligible pairs only. The same people recur across rows.\par}\end{minipage}\par
+
+\subhead{Which burn specimens were compared}
+
+\href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178411}{GSE178411} contains 108 samples. The subgroup counts in the study summary total 110. Individual records identify 24 normal skin specimens, 22 early wounds, 29 late wounds, three chronic wounds, 28 hypertrophic scars and two normal scars. We selected matched samples using the patient field and confirmed it against the patient label in each title. The run records specify NovaSeq 6000 for the matched specimens. The study summary mentions HiSeq.\par
+
+Early samples came from eight people on days 3–7 (11 wounds). Another eight supplied 14 wounds on days 8–19. One wound collected on day 19 came from a patient whose donor skin and other wound were sampled on day 10. All other dates matched within patients. Anatomical site was unspecified for donor skin. Table~2 shows how pooling sites and matching dates affected the estimate.\par
+
+\clearpage
+
+\hypertarget{section-2}{}\tophead{2\quad How the junctions were counted}\label{sec:2}
+
+The GRCh38 inclusion junctions for EDA connect 215379317 to 215380811 and 215381080 to 215382212 on chromosome 2 in ascending coordinate order. The skipping junction connects the two outer bases. For EDB the corresponding pairs are 215391814 to 215392931 and 215393203 to 215394528. Transcript order runs from higher to lower coordinates.\par
+
+We searched paired reads for 12 distinct 27-base words per junction, allowing 8–19 bases per side. We checked both orientations against chromosomes 1–22, X, Y and mitochondrial DNA and against sequences spanning 376,443 annotated junctions. All 72 words matched only their intended junction in these references. This test does not cover every variant or unannotated transcript.\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/S1.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. S1 \textbar\ EDA estimates by boundary and read length.} \textbf{a,} Each point denotes one person for one boundary. Small vertical offsets separate overlapping points. Black marks give means. Lower and upper refer to genomic coordinates. The two early contrasts use intact skin as reference. Burns use eligible full-library pairs. S014 and S021 use recount3. \textbf{b,} Exact matches in five million fragments per run for the six-week comparison. Full means the native length of each series. The 12-base anchor uses 35-base words at native read length. The last column gives the number of people passing both series.\par\end{minipage}\par\addvspace{5pt}
+
+We extracted non-overlapping read ranges with NCBI SRA Toolkit 3.4.1. We checked requested byte ranges against archive size and entity tag, recorded block and decoded-stream SHA-256 digests and checked fragment totals and read lengths. We used the READ column and did not filter on individual base qualities. Because we retrieved selected columns, we could not verify whole-archive digests. A second implementation using a 16-base seed with outward extension reproduced all 72 checks of primary and mate-level counts across four runs.\par
+
+The day-7 EDA increases in four disjoint windows were 42.87, 40.85, 41.07 and 41.34 points. The longer sequence gave 41.92 points. Counting the mates separately gave 37.67 and 42.34 points. These comparisons assess measurement stability in the same participants.\par
+
+\clearpage
+
+\hypertarget{section-3}{}\tophead{3\quad Sensitivity to measurement and eligibility}\label{sec:3}
+
+\subhead{Junction support in burn tissue}
+
+All 14 eligible patients had higher inclusion at both EDA boundaries in the full libraries. The mean remained positive after removing any one patient (40.75–44.51 points). With the same threshold, the early and late groups each had seven evaluable pairs. Mean changes were 46.85 and 38.31 points, respectively. Different patients contributed to the two groups. Their difference cannot establish a time course within patients.\par
+
+\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\small\textbf{Table 2 \textbar Burn estimates under alternative counting rules}\par\vspace{3pt}
+
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}\toprule
+
+\textbf{Analysis} & \textbf{Pairs} & \textbf{Positive} & \textbf{Mean} & \textbf{Median} & \textbf{Range}\\\midrule
+
+Primary, 5 million & 4 & 4 & 49.28 & 47.86 & 37.78–63.61\\
+
+Full libraries & 14 & 14 & 42.58 & 42.42 & 17.45–66.36\\
+
+Same day only & 14 & 14 & 43.35 & 42.42 & 25.12–66.36\\
+
+Equal site weights & 14 & 14 & 42.10 & 41.65 & 17.16–66.36\\
+
+Support \(\geq\) 5 & 16 & 16 & 39.71 & 40.09 & 17.45–66.36\\
+
+Support \(\geq\) 25 & 12 & 12 & 40.28 & 40.09 & 17.45–61.69\\
+
+\bottomrule\end{tabularx}\par\vspace{3pt}{\raggedright\footnotesize Each patient contributes once. Unless specified, the analysis pools all wound sites, uses full libraries and requires ten informative counts per boundary in each tissue. The range gives the smallest and largest changes among eligible patients. Changes are in percentage points.\par}\end{minipage}\par
+
+\subhead{Exon and gene abundance}
+
+For each interval we averaged the number of exact matches per reference 27-mer. We divided EDA depth by the mean depth in two adjacent intervals (chr2:215379130–215379317 and chr2:215382212–215382325). EDB flanks were chr2:215391632–215391814 and chr2:215394528–215394719. We multiplied each ratio by 100. The ratios need not lie between 0 and 100. They provide a local coverage check and cannot be interpreted as inclusion percentages.\par
+
+For each gene we divided its deposited count by its geometric mean across libraries. The median of these ratios across genes gave the library size factor. We required positive counts throughout, leaving 11,997 genes in the early series and 16,427 in burns. We used equal specimen weights for patient-level gene abundance. The mean log\(_{2}\) changes in \textit{FN1} abundance at days 1 and 7 were \ensuremath{-}0.14 and 2.52 by FPKM and \ensuremath{-}0.36 and 2.48 by median-of-ratios scaling. The methods disagreed on the direction of the day-1 change in one participant.\par
+
+\subhead{The scale of the EDA–EDB comparison}
+
+For each exon we averaged the log\(_{2}\) ratios of inclusion to skipping counts at the two boundaries. All required counts were positive in the early study. The mean day-1 log\(_{2}\) odds changes were 1.79 for EDA and 2.31 for EDB. Only one participant showed a larger gain for EDA on this scale. Between days 1 and 7, EDA gained 1.28 and EDB 0.35 log\(_{2}\) units, with the larger increase in EDA for all five. Adding half a count left both orderings unchanged. In burns, five of 12 jointly eligible pairs had at least one zero EDB inclusion count in donor skin. EDA gained more on the log odds scale in three of seven assessable pairs without a correction and in ten of 12 with the addition. The ordering in burns therefore depends on the offset and on which patients contribute.\par
+
+\clearpage
+
+\hypertarget{section-4}{}\tophead{4\quad Six-week response and exon ranking}\label{sec:4}
+
+\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\small\textbf{Table 3 \textbar Repeated measurements in the six-week series}\par\vspace{3pt}
+
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+
+\textbf{Runs used} & \textbf{Baseline} & \textbf{Day 42} & \textbf{Change} & \textbf{95\% interval}\\\midrule
+
+S014 (125 bases) & 10.74 & 46.62 & 35.88 & 32.26–39.02\\
+
+S021 (150 bases) & 26.10 & 45.11 & 19.01 & 14.88–22.39\\
+
+S021 and S032 & 25.29 & 45.14 & 19.85 & 15.64–23.21\\
+
+All series pooled & 22.80 & 45.55 & 22.75 & 18.50–26.10\\
+
+\bottomrule\end{tabularx}\par\vspace{3pt}{\raggedright\footnotesize Each row represents the same 13 participants. Changes and participant bootstrap intervals are in percentage points. Values before and after injury are means of participant percentages. We pooled counts for each participant at each visit before calculating the fractions.\par}\end{minipage}\par
+
+\subhead{Depth and keloid history}
+
+The comparison by instrument combined nine additional S032 runs with S021 in participants who had both visits. The mean difference from S014 was 16.03 points (95\% interval 14.18–17.86). For each participant and visit we sampled the two inclusion counts and the skipping count without replacement to match the smaller total across instruments. Across 20,000 draws the median gap was 16.02 points. Only 52.6\% of draws kept all 13 changes positive in the combined HiSeq 3000 measurements.\par
+
+With all runs pooled, the mean EDA increases were 25.62 points in eight people with a history of keloids and 18.15 in five controls. The 7.47-point difference gave \(P\)~=~0.0559 by exact label allocation. Tests at the two boundaries gave \(P\)~=~0.123 and \(P\)~=~0.023. The small groups and the discrepancy between boundaries preclude a firm conclusion about keloid history.\par
+
+\subhead{Choice of flanking junctions}
+
+We enumerated internal exons of GENCODE 39 transcripts on canonical chromosomes. Each candidate required observed junctions on the same strand linking the exon to both flanks and linking the flanks to one another. We selected the triplet with the highest minimum support across the 26 pooled samples. We broke ties by higher total support and then by lower outer genomic coordinates. We reapplied the coverage rule to every sample in each series.\par
+
+S014 and S021 shared 5,344 eligible exons. The absolute gap for EDA ranked first among 5,388 eligible triplets before restriction to one per exon. It also ranked first among 1,610 exons at a threshold of 25. It ranked first at the lower-coordinate boundary and second at the upper one. With S032 combined with S021, EDA ranked first among 5,352 events. The rank remained first in 65.7\% of the bootstrap distribution for that comparison.\par
+
+\subhead{Stability of the rank}
+
+We enumerated all 5,200,300 ways of drawing 13 participants with replacement while ignoring draw order. We weighted each by its multinomial probability. We held the event set fixed and ranked the absolute mean gaps. For S014 versus S021, EDA ranked first in 55.3\% and second in 37.8\% of the distribution. \textit{COL6A3} ranked ahead of EDA in 40.7\%. These frequencies describe the influence of participant weights in this sample.\par
+
+\clearpage
+
+\hypertarget{section-5}{}\tophead{5\quad Testing the technical explanation}\label{sec:5}
+
+We compared gene profiles from S014 and the pooled HiSeq 3000 runs. We divided each gene’s coverage by summed gene coverage, scaled to one million, added 0.5 and took log\(_{2}\). Among 23,832 genes with positive mean transformed expression in both series, we centred each gene within series and visit. Each of 26 profiles correlated most strongly with the corresponding participant in the other series. This makes widespread sample swaps unlikely. Other technical differences remain possible.\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/S2.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. S2 \textbar\ Signals shared across samples.} \textbf{a,} Each line represents a participant. We selected the 50 most induced and 50 most reduced genes in the other 12 participants and subtracted matched stable-gene differences. The vertical axis gives the pooled HiSeq 3000 value minus S014 after this subtraction. \textbf{b,} Mean absolute log\(_{2}\) error for predicting S021 in even-numbered autosomes excluding chromosome 2. Low denotes 1,075 gene–sample combinations at or below one fifth of the gene mean. All denotes 138,969 eligible combinations.\par\end{minipage}\par\addvspace{5pt}
+
+Within each training set we averaged changes across the series and ranked genes by this average. We matched each gene to the stable gene with the closest baseline expression, without replacement. Stable genes changed by less than 0.1 log\(_{2}\) units in absolute value. Relative to these controls, induced genes measured 0.89 log\(_{2}\) units higher at baseline in the pooled HiSeq 3000 data. Reduced genes showed a corresponding excess of 0.95 units at day 42.\par
+
+Adding the study mean improved predictions most when relative abundance was low. In those combinations, absolute error averaged 1.011 log\(_{2}\) units for S014 alone, 0.746 after a gene-specific shift, 0.622 with a separately fitted visit mean and 0.308 with the study mean. Across all eligible combinations the gene-specific shift performed better than the study mean (0.128 versus 0.158). We estimated each gene shift as the median between-series log difference in the other participants.\par
+
+\clearpage
+
+\hypertarget{section-6}{}\tophead{6\quad Model specification and falsification tests}\label{sec:6}
+
+We used sample labels to match the 27 S014 profiles to the 27 S021 profiles. We included one unpaired day-42 sample in the technical reference mean. We excluded it from paired comparisons. For each gene we calculated its S014 mean across all 27 profiles. Training required an odd autosome, a mean of at least five coverage units per million and a sample value no greater than one fifth of that mean. We minimised the sum of absolute differences in log\(_{2}\) expression between S021 and a mixture of the corresponding S014 profile and the S014 study mean.\par
+
+\subhead{Why abundance matters}
+
+Let x denote one sample’s coverage-normalised count at an inclusion junction or the skip junction, and m its study mean. The model uses (1 \ensuremath{-} w)x + wm, with a single weight w = 0.1076. We applied this operation to each count before calculating fractions. For a boundary denominator D and its mean M, the effective contribution of the mean profile is\par
+
+\[ \frac{wM}{(1-w)D+wM}. \]
+
+For the 13 paired participants, contributions at the lower and upper boundaries averaged 53.1\% and 47.8\% before injury, compared with 7.4\% and 7.3\% at day 42. These contributions describe the fitted mixture. They cannot establish how much background RNA was present.\par
+
+\subhead{Tests of the model}
+
+Refitting on even autosomes excluding chromosome 2 gave w = 0.104. Fitting the reverse direction gave a weight near zero. For eight Y-linked coding genes chosen by mean expression of at least ten units per million in male-labelled S014 samples, summed signal in four female-labelled samples averaged 1.16 in S014, 37.11 in S021 and 47.72 under the fitted model. With only two female participants we restricted this check to aggregate values. Differences in mapping, expression and preparation remain possible.\par
+
+We held out each participant in turn, omitting both visits from the fit and reference mean before predicting that participant’s gap. For EDA the mean absolute error was 3.16 points, compared with 3.28 using the other participants’ observed mean gap. For EDA the model predicted the mean gap more accurately than a zero-gap prediction in all 200 random partitions of S014 counts. In each partition we used one binomial half to predict the gap and the complementary half minus S021 to estimate it. On other held-out chromosomes mean absolute error declined only from 0.401 to 0.395 points in this check. Partitions and omissions reuse the same biological samples.\par
+
+S032 covered ten samples, six before injury and four afterwards. The model predicted S032 with an absolute error of 4.29 points, compared with 8.62 using S014 alone and 2.76 using the corresponding S021 value. These series share participant labels and instrument class. We cannot use these observations to determine the true baseline.\par
+
+\clearpage
+
+\hypertarget{section-7}{}\tophead{7\quad Other human cohorts and cell experiments}\label{sec:7}
+
+\subhead{Two studies with limited junction support}
+
+\href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97615}{GSE97615} included four skin samples per day, each from a different donor.\textsuperscript{\hyperlink{ref-1}{1}} Only two, three and four samples qualified on days 1, 3 and 6, respectively. Their mean inclusion estimates were 11.08\%, 46.28\% and 53.47\%. In this study day 1 was the unwounded biopsy, whereas in \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174661}{GSE174661} day 1 followed injury by 24 hours. The \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97615}{GSE97615} groups therefore provide no within-person change estimates.\par
+
+In \href{https://www.ncbi.nlm.nih.gov/bioproject/PRJNA905476}{PRJNA905476}, eight people had baseline edge and nonlesional samples and five had repeat samples.\textsuperscript{\hyperlink{ref-2}{2}} We used 26 short-read libraries and counted exact matches at positions 4–30 in either orientation. Only one of five initially nonlesional pairs met the threshold of ten. Lowering it to five admitted four pairs, of which three rose. At the lesion edge four pairs met the original threshold and the mean change was \ensuremath{-}1.66 points. With so few eligible pairs, this study offers little information on the six-week magnitude.\par
+
+\subhead{An opposing response in fibroblasts}
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/S3.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. S3 \textbar\ Fibronectin after CFIm25 depletion.} \textbf{a,} Each segment connects two exon changes in one dermal line or lung passage. \textbf{b,} Each point compares the change in normalised exon coverage with the change in gene-wide coverage. The dashed line marks equal changes. The two lung passages share a cell line.\par\end{minipage}\par\addvspace{5pt}
+
+We matched five dermal lines in \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137276}{GSE137276} and two passages of CCD8Lu in \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108352}{GSE108352} by their control and depletion labels.\textsuperscript{\hyperlink{ref-3}{3},\hyperlink{ref-4}{4}} EDA inclusion fell by 21.00 points on average in dermal cells (\(P\)~=~0.0625) and 23.53 in lung cells. In the lung passages, gene-wide \textit{FN1} coverage rose by 0.24 log\(_{2}\) units while EDA coverage fell by 0.33. Treating the two passages as separate donors would overstate the evidence.\par
+
+Among 4,074 shared triplets with support of at least 25, only EDA and an exon in \textit{CCSER2} fell by ten or more points in both cell studies and rose by at least ten in the pooled wound comparison. Three events showed the reverse pattern. The wound result prompted this search. The counts describe how frequently the selected pattern occurred, without testing direct regulation.\par
+
+\clearpage
+
+\hypertarget{section-8}{}\tophead{8\quad Counting uncertainty for individual burn patients}\label{sec:8}
+
+Precision varies even above the threshold of ten informative counts. We used the full libraries to examine that uncertainty for every patient, including the two below threshold. We treated inclusion versus skipping as a binomial observation at each boundary and site, conditional on the number of informative fragments. We calculated a two-sided 98.75\% Clopper–Pearson interval at each of the four measurements per patient. To bound the change we averaged the two lower wound limits and subtracted the average upper donor-skin limits, then reversed these choices for the upper bound.\par
+
+\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\small\textbf{Table 4 \textbar EDA measurements and conditional bounds in burn patients}\par\vspace{3pt}
+
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}\toprule
+
+\textbf{Patient} & \textbf{Skin n} & \textbf{Wound n} & \textbf{Skin (\%)} & \textbf{Wound (\%)} & \textbf{Change} & \textbf{Bounds}\\\midrule
+
+P30 & 52 & 3894 & 18.1 & 53.2 & 35.1 & 16.4 to 48.1\\
+
+P32 & 45 & 6418 & 38.9 & 56.3 & 17.5 & \ensuremath{-}2.7 to 35.4\\
+
+P37 & 52 & 414 & 14.5 & 53.9 & 39.4 & 18.2 to 54.4\\
+
+P40 & 28 & 1511 & 12.1 & 67.5 & 55.4 & 31.7 to 67.1\\
+
+P42 & 37 & 4332 & 35.3 & 62.6 & 27.3 & 4.8 to 46.3\\
+
+P43 & 111 & 2071 & 8.5 & 70.2 & 61.7 & 50.4 to 69.3\\
+
+P45 & 60 & 1353 & 25.6 & 66.4 & 40.8 & 21.3 to 56.4\\
+
+P54 & 20 & 1052 & 9.3 & 75.7 & 66.4 & 36.6 to 77.9\\
+
+P55 & 39 & 1587 & 39.0 & 64.1 & 25.1 & 2.1 to 45.5\\
+
+P61 & 23 & 2444 & 23.4 & 69.8 & 46.4 & 16.7 to 65.7\\
+
+P71 & 30 & 2922 & 6.7 & 41.5 & 34.8 & 12.5 to 43.4\\
+
+P75 & 110 & 3185 & 11.1 & 65.6 & 54.5 & 43.2 to 62.4\\
+
+P76 & 61 & 7078 & 15.8 & 59.8 & 44.1 & 28.1 to 54.9\\
+
+P77 & 9 & 546 & 15.6 & 34.5 & 18.9 & \ensuremath{-}30.9 to 39.1\\
+
+P78 & 8 & 2725 & 41.0 & 61.4 & 20.4 & \ensuremath{-}24.3 to 56.4\\
+
+P80 & 210 & 4241 & 14.5 & 62.3 & 47.7 & 38.9 to 55.0\\
+
+\bottomrule\end{tabularx}\par\vspace{3pt}{\raggedright\footnotesize Support n is the smaller of the two boundary denominators. Changes and bounds are in percentage points. P77 and P78 fall below the primary threshold. We rounded the values after calculating each change.\par}\end{minipage}\par
+
+The four intervals give at least 95\% simultaneous coverage for one patient under this counting model by the Bonferroni inequality. The two boundaries may share skipping evidence. It assumes independent informative fragments within each estimate. Duplicate molecules, mixed wound sites or systematic mapping errors could invalidate this assumption. The bounds describe counting error within one patient. They give no population interval or simultaneous guarantee across patients.\par
+
+\clearpage
+
+\hypertarget{section-9}{}\tophead{9\quad Early changes in inclusion and skipping}\label{sec:9}
+
+The EDA fraction can rise if inclusion reads increase or skipping reads decrease. We examined both possibilities after analysing inclusion in \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174661}{GSE174661}.\par
+
+\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\small\textbf{Table 5 \textbar EDA inclusion and conditional bounds in the five volunteers}\par\vspace{3pt}
+
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}\toprule
+
+\textbf{Volunteer} & \textbf{Skin (\%)} & \textbf{Day 1 (\%)} & \textbf{Day 7 (\%)} & \textbf{Day 1 change} & \textbf{Day 7 change}\\\midrule
+
+1 & 11.22 & 39.92 & 50.98 & 28.70 (19.06–37.51) & 39.76 (33.63–44.90)\\
+
+2 & 22.22 & 38.96 & 53.34 & 16.75 (10.66–22.74) & 31.12 (25.90–36.16)\\
+
+3 & 11.46 & 24.42 & 53.00 & 12.96 (7.09–18.88) & 41.55 (37.69–45.16)\\
+
+4 & 9.83 & 36.15 & 55.59 & 26.32 (17.07–35.17) & 45.76 (40.40–50.41)\\
+
+5 & 10.49 & 27.47 & 59.07 & 16.98 (9.67–24.20) & 48.58 (43.64–53.07)\\
+
+\bottomrule\end{tabularx}\par\vspace{3pt}{\raggedright\footnotesize Labels follow the study’s Healthy1 to Healthy5 identifiers. Changes are in percentage points from the same baseline. Each pair of bounds measures counting uncertainty as in section 8.\par}\end{minipage}\par
+
+\subhead{What changed on day 1}
+
+We expressed each junction count per million sequenced pairs. Subtracting the log\(_{2}\) change in skipping from that in inclusion gives the log\(_{2}\) odds change at each boundary. Scaling both rates by the same factor leaves this difference unchanged.\par
+
+\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\small\textbf{Table 6 \textbar Changes in junction rates and gene abundance on day 1}\par\vspace{3pt}
+
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}\toprule
+
+\textbf{Volunteer} & \textbf{Lower} & \textbf{Upper} & \textbf{Skip} & \textbf{Log\(_{2}\) odds} & \textbf{Gene FPKM} & \textbf{Gene MR}\\\midrule
+
+1 & 2.93 & 2.98 & 0.56 & 2.40 & 0.52 & 0.56\\
+
+2 & 0.61 & 0.60 & \ensuremath{-}0.56 & 1.17 & \ensuremath{-}0.28 & \ensuremath{-}0.45\\
+
+3 & 0.11 & 0.22 & \ensuremath{-}1.15 & 1.32 & \ensuremath{-}0.80 & \ensuremath{-}1.04\\
+
+4 & 1.48 & 2.39 & \ensuremath{-}0.43 & 2.37 & 0.30 & \ensuremath{-}0.38\\
+
+5 & 0.93 & 0.80 & \ensuremath{-}0.83 & 1.70 & \ensuremath{-}0.45 & \ensuremath{-}0.50\\
+
+\bottomrule\end{tabularx}\par\vspace{3pt}{\raggedright\footnotesize All entries are changes on a log\(_{2}\) scale. Lower and upper are the two inclusion junctions in genomic order. Log\(_{2}\) odds is the mean of the two boundary changes. MR denotes median-of-ratios scaling. We calculated all changes before rounding.\par}\end{minipage}\par
+
+Both inclusion rates rose in all five volunteers. Skipping fell in four. After scaling by the size factors from gene counts, the inclusion changes in volunteer 3 straddled zero (\ensuremath{-}0.05 and 0.06 log\(_{2}\) units). The rise in EDA fraction was more consistent than the rise in inclusion rates.\par
+
+By day 7 both inclusion rates and the skipping rate per million exceeded baseline in all five people. These relative rates cannot establish transcript numbers per cell.\par
+
+\clearpage
+
+\hypertarget{section-10}{}\tophead{10\quad Limits on the possible combinations of exons}\label{sec:10}
+
+For a common pool of transcripts, let A and B denote the percentages containing EDA and EDB, respectively, and J the percentage containing both. The four combinations have percentages J, A \ensuremath{-} J, B \ensuremath{-} J and 100 \ensuremath{-} A \ensuremath{-} B + J. Each must be non-negative. This gives bounds on A \ensuremath{-} J, the percentage containing EDA and lacking EDB,\par
+
+\[ \max(0,A-B)\ \leq\ A-J\ \leq\ \min(A,100-B). \]
+
+Both endpoints correspond to feasible assignments of all four percentages. We allowed different assignments for each tissue and participant. To bound each change we subtracted the earlier upper limit from the later lower limit, then the earlier lower limit from the later upper limit. We averaged these bounds across participants. A separate linear programme over the four percentages reproduced the limits. No assumption of independent exon choices is needed.\par
+
+\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\small\textbf{Table 7 \textbar Possible changes in the percentage containing EDA without EDB}\par\vspace{3pt}
+
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+
+\textbf{Comparison} & \textbf{Pairs} & \textbf{Fixed estimates} & \textbf{Count bounds} & \textbf{Positive}\\\midrule
+
+Day 1 vs skin & 5 & 3.82 to 25.51 & \ensuremath{-}10.71 to 36.27 & 0/5\\
+
+Day 7 vs skin & 5 & 21.40 to 46.52 & 12.87 to 53.69 & 5/5\\
+
+Day 7 vs day 1 & 5 & 1.06 to 37.54 & \ensuremath{-}9.19 to 50.19 & 1/5\\
+
+Burn vs donor skin & 12 & 20.39 to 45.34 & \ensuremath{-}9.96 to 63.76 & 3/12\\
+
+Day 42, S014 & 13 & 26.58 to 40.64 & 7.30 to 50.76 & 10/13\\
+
+Day 42, S021 & 13 & 9.39 to 26.19 & \ensuremath{-}3.04 to 41.42 & 6/13\\
+
+\bottomrule\end{tabularx}\par\vspace{3pt}{\raggedright\footnotesize The two ranges describe mean changes in percentage points. The final column counts individuals with a positive lower bound after allowing for count uncertainty. Each row is a separate family of comparisons.\par}\end{minipage}\par
+
+For n people we applied the method of section 8 with a probability of 0.05/(16n) in each tail at every boundary, exon and tissue. We propagated the smallest and largest possible values through the inequalities. This gives at least 95\% simultaneous coverage within a row under the counting model, conditional on the samples, coverage and common transcript pool. This model omits systematic bias, variation between people and selection effects at low coverage.\par
+
+At day 7 versus intact skin the mean lower bound was 22.31 points with longer anchors and 18.24 and 21.49 using each mate alone. Allowing either boundary in each tissue reduced it to 11.73. Allowing each measured percentage to differ by up to five points reduced it to 6.40, with four of five individual lower limits positive. Combining count uncertainty with arbitrary weights on the two boundaries in each sample widened the day-7 interval to 2.89–59.62. Here we used the smallest lower and largest upper boundary limits before applying the inequalities.\par
+
+\clearpage
+
+\hypertarget{section-11}{}\tophead{11\quad Could two fixed sources account for the early changes?}\label{sec:11}
+
+If two sources each supply \textit{FN1} RNA with fixed exon fractions, varying their contributions traces a straight line in Fig.~S4a. This assumes both assays sample the same pool. Each person can have a different line.\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/S4.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. S4 \textbar\ Testing a mixture of two sources.} \textbf{a,} The line joins intact skin and day 7. At the observed day-1 EDA fraction, the open circle gives the predicted EDB fraction and the filled circle the measurement. \textbf{b,} Orange points show their differences. Blue lines allow for counting uncertainty across all five volunteers.\par\end{minipage}\par\addvspace{5pt}
+
+By day 1, EDA had gained 49.9\% of its day-7 increase and EDB 79.3\%, averaging within-person ratios. Day-1 EDB lay above the line in all five people (mean excess 4.28 points, range 1.54–8.43). Using the higher-coordinate junction for each exon reversed the sign in person 1 (\ensuremath{-}0.13 points).\par
+
+This analysis was post hoc. For EDA and EDB percentages A and B, the excess is\par
+
+\[ B_1-B_0-(B_7-B_0)\frac{A_1-A_0}{A_7-A_0}. \]
+
+We used exact limits (section 8) with 0.05/120 in each tail for 60 boundaries. The denominator stayed positive. The expression is monotone or constant in each variable separately, so the 64 corners give its extremes. Every range included zero. A change in the mixture alone remains possible.\par
+
+\FloatBarrier\tophead{References}\begingroup\small\setlength{\parskip}{2pt plus .6pt}\raggedright
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-1}{}1.\enspace Iglesias-Bartolome R, Uchiyama A, Molinolo AA, Abusleme L, Brooks SR, Callejas-Valera JL et al. Transcriptional signature primes human oral mucosa for rapid wound healing. \textit{Sci Transl Med} \textbf{10}, eaap8798 (2018). \href{https://doi.org/10.1126/scitranslmed.aap8798}{\nolinkurl{10.1126/scitranslmed.aap8798}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-2}{}2.\enspace Zhu YO, MacDonnell S, Kaplan T, Liu C, Ali Y, Rangel SM et al. Defining a Unique Gene Expression Profile in Mature and Developing Keloids. \textit{JID Innov} \textbf{3}, 100211 (2023). \href{https://doi.org/10.1016/j.xjidi.2023.100211}{\nolinkurl{10.1016/j.xjidi.2023.100211}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-3}{}3.\enspace Weng T, Huang J, Wagner EJ, Ko J, Wu M, Wareing NE et al. Downregulation of CFIm25 amplifies dermal fibrosis through alternative polyadenylation. \textit{J Exp Med} \textbf{217}, e20181384 (2020). \href{https://doi.org/10.1084/jem.20181384}{\nolinkurl{10.1084/jem.20181384}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-4}{}4.\enspace Weng T, Ko J, Masamha CP, Xia Z, Xiang Y, Chen NY et al. Cleavage factor 25 deregulation contributes to pulmonary fibrosis through alternative polyadenylation. \textit{J Clin Invest} \textbf{129}, 1984–1999 (2019). \href{https://doi.org/10.1172/jci122106}{\nolinkurl{10.1172/jci122106}}.\par
+
+\endgroup
+
+\end{document}

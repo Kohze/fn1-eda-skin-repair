@@ -1,0 +1,231 @@
+\input{layout.tex}
+
+\newcommand{\runningtitle}{Fibronectin splicing in human skin}
+
+\newcommand{\papertype}{Research article}
+
+\newcommand{\papertitle}{Fibronectin EDA inclusion rises early\\in human skin repair}
+
+\hypersetup{pdftitle={Fibronectin EDA inclusion rises early in human skin repair},pdfauthor={Robin Gounder and Samuel Schmidt},pdfkeywords={fibronectin, alternative splicing, wound healing, skin, RNA sequencing}}
+
+\begin{document}
+
+\frontmatter
+
+\begin{paperabstract}
+An increase in RNA encoding fibronectin extra domain A (EDA) in a wound could reflect greater expression of the gene, more frequent inclusion of the exon or both. We compared exon inclusion with total \textit{FN1} RNA in skin from five volunteers. Mean EDA inclusion rose from 13.0\% in intact skin to 33.4\% in day-1 wounds and 54.4\% in day-7 wounds. By day 1, EDA inclusion had risen in all five volunteers, whereas total \textit{FN1} RNA rose in only two by the published expression measure. Between days 1 and 7, inclusion rose by 21.0 percentage points for EDA and 3.4 for extra domain B (EDB). In a separate study of burns, four of 16 patients met the coverage criterion at the initial sequencing depth. With complete libraries, 14 qualified and mean EDA inclusion was 42.6 points higher in wounds than in paired donor skin. For 13 other participants, two sequencing series gave mean six-week increases of 35.9 and 19.0 points, largely because the baseline estimates differed. EDA inclusion thus rose even in volunteers whose total \textit{FN1} RNA fell, and the difference between the two exons widened over the first week.\par
+\end{paperabstract}
+
+\paperkeywords{fibronectin, alternative splicing, wound healing, skin, RNA sequencing}
+
+\tophead{Introduction}
+
+Fibronectin reaches a healing wound from plasma and from cells in the tissue. Alternative splicing of \textit{FN1} determines whether transcripts encode either or both of two extra domains, EDA and EDB. Plasma fibronectin lacks both.\textsuperscript{\hyperlink{ref-1}{1}} During experimental skin repair, macrophages and fibroblasts express fibronectin variants that contain these domains.\textsuperscript{\hyperlink{ref-2}{2},\hyperlink{ref-3}{3}} Disrupting the regulation of EDA splicing impairs wound healing in mice.\textsuperscript{\hyperlink{ref-4}{4}} In rabbits, the early response of individual variants depends on tissue and age.\textsuperscript{\hyperlink{ref-5}{5}}\par
+
+In human skin incisions, Xue and colleagues detected RNA for both domains by in situ hybridisation. Both signals increased within three hours of injury, with a stronger signal for EDA than for EDB.\textsuperscript{\hyperlink{ref-6}{6}} A separate study found an early increase in EDA-containing fibronectin after injury to cultured human skin fibroblasts.\textsuperscript{\hyperlink{ref-7}{7}} A stronger signal for one domain could arise from an increase in total \textit{FN1} RNA, a higher proportion of transcripts containing that domain, or both.\par
+
+Studies of human scars have examined fibronectin production by fibroblasts and the accumulation of EDA-containing fibronectin in keloids.\textsuperscript{\hyperlink{ref-8}{8},\hyperlink{ref-9}{9},\hyperlink{ref-10}{10}} One study compared biopsies taken before and six weeks after wounding in people with and without a history of keloids.\textsuperscript{\hyperlink{ref-11}{11}} Zhu and colleagues subsequently identified \textit{FN1} in a network of wound-associated splicing events in those data.\textsuperscript{\hyperlink{ref-12}{12}} These observations leave open how closely the two extra domains track one another during repair.\par
+
+We measured inclusion of both exons in the same human skin samples. We asked when the EDA fraction first differed from intact skin, whether total gene abundance changed in parallel and whether the same pattern appeared in burns. We then used two sets of sequencing data from the six-week cohort to determine how much the estimated response depended on the measurement.\par
+
+\clearpage
+
+\tophead{Results}
+
+\subhead{Exon use changes by day 1}
+
+Five volunteers each provided intact lower-leg skin and tissue from two experimental wounds.\textsuperscript{\hyperlink{ref-13}{13}} The investigators sampled one wound after a day and the other after a week. We counted fragments joining an extra exon to either neighbour and fragments skipping it. We averaged the two boundary estimates of inclusion (Fig.~1).\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/F1.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. 1 \textbar\ Exon inclusion and total fibronectin RNA after injury.} \textbf{a,} Exons in transcript order. Solid arcs show inclusion and dashed arcs show skipping. Grey boxes denote flanking exons. The break omits intervening sequence. Local junctions cannot resolve which exons share a molecule. \textbf{b,c,} Each line links samples from one person. Horizontal marks and labels give means. Small offsets separate observations. \textbf{d,} Each point compares one wound with intact skin from the same person. The vertical line marks no change in gene-level FPKM. Colours and symbols distinguish sampling days.\par\end{minipage}\par\addvspace{5pt}
+
+EDA inclusion rose in every participant from intact skin to day 1 and again from day 1 to day 7. Both junctions showed both increases in all five volunteers. The primary day-7 change averaged 41.35 percentage points (median 41.55, range 31.12–48.58). Omitting one person at a time gave means of 39.55–43.91 points. The two-sided sign test gave \(P\)~=~0.0625, the smallest attainable value with five pairs.\par
+
+The day-1 increase averaged 20.34 points. Total \textit{FN1} RNA rose in two volunteers by the published abundance measure and in one after median-of-ratios normalisation. At day 7 both measures rose in all five. Per million fragments, both EDA inclusion counts rose by day 1 in every volunteer, whereas skipping counts fell in four (Supplementary Tables 5 and 6).\par
+
+EDB inclusion rose by 11.36 points on day 1 and 14.79 points on day 7 relative to intact skin. At day 7 the increase in EDA exceeded that in EDB by 19.47–32.48 points across participants. Between days 1 and 7 the mean increases were 21.01 points for EDA and 3.43 for EDB. The gap widened by 9.29–25.25 points across the five volunteers.\par
+
+\clearpage
+
+\subhead{Low coverage in donor skin limits the burn comparison}
+
+We identified 16 burn patients with RNA measurements from uninjured donor skin and one or more acute wound sites (\href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178411}{GSE178411}). Both tissues came from patients who had already sustained burns, so the comparison measures a difference between sites. Eight patients contributed wounds on days 3–7 and eight on days 8–19.\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/F2.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. 2 \textbar\ Junction support and paired EDA estimates in burn patients.} \textbf{a,} Each row represents a patient. We pooled counts across available wound sites. The column at right gives the smaller of the two boundary denominators in donor skin. Open symbols indicate pairs below the threshold of ten. \textbf{b,} Number of patients who met that threshold in both tissues as we increased the number of paired fragments per library. \textbf{c,} Change in exon-body coverage relative to flanking exons against the change in junction-based inclusion. Open symbols have the same meaning as in a. Panels a and c use the complete libraries.\par\end{minipage}\par\addvspace{5pt}
+
+With five million fragments per library, only four pairs had enough junction evidence in both tissues. The other 12 fell below the threshold in donor skin. The four increases averaged 49.28 points (two-sided sign test, \(P\)~=~0.125). The analysis fell short of our requirement for at least 12 evaluable pairs.\par
+
+At the planned depth of 20 million fragments per library, 14 pairs qualified. In all 14, EDA inclusion was higher in the wound at both boundaries (mean increase 43.07 points). Counting the complete libraries retained the same 14 patients. Mean inclusion was 19.49\% in donor skin and 62.07\% in wounds, a difference of 42.58 points (95\% participant bootstrap interval 35.46–49.77).\par
+
+In the other two patients, donor skin yielded only nine and eight counts at the less covered boundary. Both patients had higher junction estimates and greater exon coverage relative to flanking exons in the wound (Fig.~2). We show their estimates but exclude them from the mean. Bounds for the change based on count uncertainty included zero for these two patients and one of the 14 eligible patients (Supplementary Table~4).\par
+
+\clearpage
+
+\subhead{Baseline estimates account for most of the six-week discrepancy}
+
+Thirteen participants contributed paired samples at baseline and day 42 to each of two complete sequencing series. Inclusion rose in all 13 in both series. Mean increases were 35.88 percentage points in S014 and 19.01 in S021. The increase in S014 exceeded that in S021 for every participant, by 16.87 points on average (95\% participant bootstrap interval 14.94–18.76).\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/F3.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. 3 \textbar\ Series differences in the same participants.} \textbf{a,b,} Each line links two estimates for one person at the indicated visit. Labels give means. \textbf{c,} Change from baseline to day 42, ordered by the S014 estimate. Circles denote S014 and squares S021 throughout a–c. K indicates a history of keloids and N a control participant. \textbf{d,} Each point represents a sufficiently covered exon. The horizontal axis gives the average of the two series-specific changes. The vertical axis gives their difference. Points for EDA and COL6A3 almost coincide.\par\end{minipage}\par\addvspace{5pt}
+
+Before injury, mean inclusion was 10.74\% in S014 and 26.10\% in S021. By day 42 the estimates differed by only 1.51 points (Fig.~3). The smallest increase, 0.13 points in S021, occurred in participant N4. The two boundaries differed in direction (\ensuremath{-}0.66 and +0.93 points). Pooling counts across the two boundaries gave \ensuremath{-}0.08 points for N4. In both series the EDA change exceeded the EDB change in every participant.\par
+
+EDA had the largest absolute gap among 5,344 evaluable cassette exons, just ahead of \textit{COL6A3} (16.29 points). The rank depended on which participants contributed. EDA ranked first after 9 of 13 participant deletions. In the exact participant bootstrap distribution, it ranked first 55.3\% of the time and second 37.8\% of the time.\par
+
+\clearpage
+
+\subhead{A shared RNA profile affects low-abundance samples most}
+
+The gap persisted when we counted five million fragments per run and trimmed both mates to 125 bases (15.30 points, Fig.~S1). We asked how much a background of RNA shared across samples could shift the estimate. We mixed each S014 profile with the study mean, fitting one weight to genes on odd-numbered autosomes. This excluded \textit{FN1} on chromosome 2.\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/F4.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. 4 \textbar\ Effect of a shared profile on the EDA estimate.} \textbf{a,} Predicted mean inclusion as the study mean receives more weight. The dashed line marks the weight fitted to gene expression. \textbf{b,} Predicted and observed changes for all 13 participants. The diagonal marks identity. \textbf{c,} Mean absolute error against S021 using S014 alone or adding the mean profile from the same visit or both visits. The two mixtures use the same weight. The model was developed after observing the series difference.\par\end{minipage}\par\addvspace{5pt}
+
+The fitted weight was 10.8\%. In the model, the shared component contributed about half of the EDA junction evidence before injury and only 7\% at day 42, when \textit{FN1} was abundant. The predicted mean increase was 18.22 points, close to the 19.01 measured in S021. Mean absolute error at baseline fell from 15.36 to 2.97 points. Using the mean from the same visit had little effect (Fig.~4).\par
+
+At day 42 the error rose from 1.80 to 1.89 points. The model also predicted a small decrease for N4. Across 1,892 exons on other held-out chromosomes, mean absolute error in the between-series gap fell only from 0.335 to 0.300 points. The model shows how a shared signal could affect a low-abundance baseline. It cannot establish the origin of the series difference.\par
+
+\clearpage
+
+\subhead{EDA gains more percentage points than EDB in each cohort}
+
+We restricted the comparison to people with sufficient evidence for both exons. Within each person we subtracted the change in EDA from the change in EDB. This sign convention follows an earlier study of mouse embryonic stem cells.\textsuperscript{\hyperlink{ref-14}{14}}\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/F5.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. 5 \textbar\ Comparing the two exons within each participant.} \textbf{a,} Difference between the percentage-point changes in EDB and EDA. \textbf{b,} Corresponding difference in log\(_{2}\) odds changes after adding half a count to each junction. Values to the left of zero indicate a larger gain in EDA. Each point represents a participant and the orange bars show means. The first three rows use the same five volunteers, the burn row uses 12 patients and the last two rows repeat the same 13 people. Open symbols in b mark zero counts that preclude an unadjusted log ratio. Small vertical offsets separate overlapping observations.\par\end{minipage}\par\addvspace{5pt}
+
+EDA gained more percentage points in every evaluable person (Fig.~5a). In burns, 12 patients had enough coverage of both exons. The EDA rise exceeded the EDB rise by 25.45 points on average, with individual differences of 11.65–46.70 points. The corresponding differences at six weeks were 31.35 points in S014 and 16.57 in S021.\par
+
+EDB started at a lower fraction. On day 1 the gain in log odds was larger for EDB in four of five people. Between days 1 and 7 the larger gain was in EDA in all five, as it was for all 13 participants at six weeks (Fig.~5b). In burns, the comparison depended on how we treated zero counts at EDB junctions. The ordering across studies was consistent only on the percentage-point scale.\par
+
+\clearpage
+
+\subhead{Which exon combinations fit the measurements?}
+
+The short reads cannot show whether a single RNA carries both exons. We asked what the measurements imply if both exon fractions describe the same pool of \textit{FN1} transcripts. Even if every transcript with EDB also contains EDA, any excess of EDA over EDB must come from transcripts that contain EDA and lack EDB. The fraction with EDA and without EDB cannot exceed the total fraction with EDA.\par
+
+\par\addvspace{7pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=\linewidth]{figures/F6.pdf}\par\vspace{4pt}\raggedright\small\textbf{Fig. 6 \textbar\ Ranges compatible with the measured exon fractions.} \textbf{a,} Each horizontal segment shows the possible fraction of RNA containing EDA and lacking EDB, taking the two exon estimates as given. \textbf{b,} Possible mean changes calculated within people and averaged over each group in Fig.~5. Solid purple segments use the estimated fractions. Dashed blue segments allow for uncertainty in junction counts across all participants in each contrast. Neither accounts for systematic bias or sampling new participants. The calculation assumes the two exons describe the same population of transcripts.\par\end{minipage}\par\addvspace{5pt}
+
+In intact skin, at most 13.04\% of transcripts could contain EDA without EDB, on average. By day 7 the corresponding minimum was 34.44\%. The mean increase compatible with the measured fractions was 21.40–46.52 percentage points. The ranges separated in all five volunteers (Fig.~6a). For transcripts carrying both domains, the measurements allowed a change in either direction (\ensuremath{-}5.17 to 19.96 points).\par
+
+Accounting for uncertainty in the counts widened the day-7 range to 12.87–53.69 points. All five individual lower limits remained positive. The wider ranges for day 1, burns and S021 included zero (Fig.~6b). When we also allowed the two boundaries to carry unequal weights, the day-7 mean lower limit fell to 2.89 points and four individual limits remained positive. The bounds may fail if the assays sample different populations of RNA. Resolving the combinations directly requires measurements that span both exons.\par
+
+\clearpage
+
+\tophead{Discussion}
+
+The fraction of fibronectin RNA containing EDA rose by day 1 in every volunteer, even though total \textit{FN1} abundance changed in different directions. By day 7 both measures had risen in all five. At six weeks the two sequencing series agreed on the direction of the mean EDA change, but their baseline measurements shifted the estimated response by almost 17 percentage points.\par
+
+\subhead{What the comparison with EDB shows}
+
+Earlier in situ measurements showed stronger signals for both domains soon after injury.\textsuperscript{\hyperlink{ref-6}{6}} In this study, inclusion of both domains increased by day 1. EDB started from a lower baseline and often showed the larger relative change. From day 1 to day 7, EDA gained more on both scales in every volunteer. Thus the responses diverged most clearly between the two wound samples. At day 7 the separate fractions also constrain how much RNA could contain EDA without EDB. Long reads would test this inference directly.\par
+
+A previous analysis of mouse embryonic stem cells used the same two exons to study Polycomb repressive complex 2 (PRC2).\textsuperscript{\hyperlink{ref-14}{14}} In those experiments, EDB inclusion fell after PRC2 disruption and recovered after EZH2 reconstitution. The difference between changes in EDB and EDA was negative both after PRC2 loss and in the human wounds. In mouse cells EDB fell more. In human skin EDA rose more. The shared sign gives no evidence for PRC2 loss in wounds.\par
+
+Reducing CFIm25 in cultured dermal fibroblasts had the opposite effect to that seen in wounds. EDA inclusion fell in all five lines, contrary to our prediction (Fig.~S3).\textsuperscript{\hyperlink{ref-15}{15},\hyperlink{ref-16}{16}} The role of CFIm25 in human wounds remains open.\par
+
+\subhead{Biological and technical limits}
+
+A wound differs from intact skin in its cellular composition. Several cell populations can supply fibronectin RNA.\textsuperscript{\hyperlink{ref-3}{3}} A change in the balance of these populations, altered exon use within cells or both could account for the observations. Even a mixture of two sources with fixed exon fractions remained compatible with the early data once we allowed for counting uncertainty (Fig.~S4). The data cannot establish whether EDA-containing protein accumulated or influenced repair. Injury, anatomical site and timing also differ between studies, precluding a single longitudinal interpretation.\par
+
+A signal shared across libraries has its largest effect on exon fractions when little RNA from the gene is present. Sample-index exchange and cross-sample RNA signals have been documented elsewhere.\textsuperscript{\hyperlink{ref-17}{17},\hyperlink{ref-18}{18}} Here the series differ in read length and instrument. The available records of sample preparation, aliquots and multiplexing cannot establish the cause. The fitted coefficient is a sensitivity parameter. Using it to adjust individual measurements would require independent calibration.\par
+
+An independent study could measure both junctions and total \textit{FN1} in paired human samples, distributing aliquots of the same RNA across batches. Cell-resolved RNA measurements could distinguish changes in cell composition from regulation within a cell type. Matched assays of EDA-containing protein would test whether the RNA response extends to the wound matrix.\par
+
+\clearpage
+
+\tophead{Methods}
+
+\subhead{Human studies and sample selection}
+
+We reanalysed public data. We chose EDA on the basis of the six-week cohort and earlier work on wound repair. For the two additional studies we documented the questions and coverage rules before examining their junction counts. The plans followed the original analyses and were not publicly registered. The unit of comparison was the participant.\par
+
+In \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174661}{GSE174661} we used the long-RNA libraries on platform GPL20301. We matched samples by patient identifier and checked titles, age, sex, BioSample and experiment accessions. Five healthy volunteers aged 64–69 years each contributed intact skin, a wound at day 1 and a separate wound at day 7. The investigators created two 4-mm lower-leg wounds and collected each wound with its margin using a 6-mm punch.\textsuperscript{\hyperlink{ref-13}{13}} We excluded five unmatched venous ulcers and all small-RNA libraries. The primary comparison was day 7 versus skin. Day 1 and EDB were secondary. We added the abundance comparison after inspecting the junction results.\par
+
+In \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178411}{GSE178411} we identified each patient and wound type from the sample records. Of 108 records, 24 described normal skin and 51 acute wounds. Sixteen patients contributed both. We retained one donor-skin specimen per patient and all 25 matched acute wound specimens. Before estimating inclusion we summed the counts across each patient’s wounds. We repeated the analysis with equal specimen weights and with only wounds sampled on the same day as the donor skin. Supplementary section 1 details the count thresholds and timing.\par
+
+In \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113619}{GSE113619} we matched all 64 runs by BioSample, experiment and visit. The investigators biopsied the same site six weeks apart. One participant lacked a baseline sample. The 13 complete participants included eight with a history of keloids and five controls.\textsuperscript{\hyperlink{ref-11}{11}} We compared one 125-base HiSeq 2500 run (S014) with one 150-base HiSeq 3000 run (S021) per visit. We analysed the additional 151-base HiSeq 3000 runs (S032) separately and reproduced the earlier pooling by instrument. The series identify the same people and visits. The records do not specify whether they used the same aliquots.\par
+
+\subhead{Junction estimates}
+
+We used GRCh38 coordinates, one-based and inclusive. EDA spans chr2:215380811–215381080 and EDB chr2:215392931–215393203 on the minus strand. For inclusion counts L and R at the lower and upper genomic boundaries and a shared skip count S, we calculated the percentage\par
+
+\[ I = 50\left(\frac{L}{L+S}+\frac{R}{R+S}\right). \]
+
+We required min(L,R) + S \(\geq\) 10 in each sample of a pair. We averaged the within-participant changes. The fractions share skipping counts and can differ with local coverage and sequence bias.\textsuperscript{\hyperlink{ref-19}{19}} Their mean estimates RNA inclusion. The counts do not enumerate individual molecules.\par
+
+\clearpage
+
+\subhead{Sequence and expression measurements}
+
+For the early and burn studies we counted exact reference matches in paired reads from the Sequence Read Archive. A 27-base word had to span the junction by at least eight bases on each side, within one mate, in either orientation. Each fragment contributed at most once to each junction. We checked target words against the primary reference chromosomes and annotated GENCODE 39 splice junctions. We repeated the assay with 35-base words and a minimum 12-base anchor. We measured exon coverage from internal 27-base words relative to the mean of the two flanks. Both measures use the same reads.\par
+
+We counted non-overlapping windows ending at 5, 10 and 20 million read pairs, then all remaining pairs. We analysed complete libraries in the early study. In burns the first five million pairs remained the primary test. We used the authors’ fragments per kilobase per million mapped fragments (FPKM) in \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174661}{GSE174661} and repeated the abundance comparison with median-of-ratios normalisation of deposited gene counts. We calculated size factors within each study using genes with positive counts in every selected sample.\par
+
+\subhead{Series comparison and model}
+
+We used recount3 junction counts and GENCODE 26 base sums in \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113619}{GSE113619}.\textsuperscript{\hyperlink{ref-20}{20}} We screened annotated internal exons with two inclusion junctions and one shared skipping junction. We selected one triplet per exon before separating the series. To assess read-length effects we also counted exact matches at equal input depth and read length. Supplementary sections 2 and 4 describe the scan and coverage checks.\par
+
+We divided each S014 gene profile by the sum of its gene coverages. We fitted one weight between 0 and 0.5 by minimising mean absolute log\(_{2}\) expression error against S021, adding 0.5 per million before taking logs. Training used 1,568 gene–sample combinations with low abundance relative to their gene’s mean (Fig.~S2). We applied the weight to the three coverage-normalised junction counts before calculating inclusion. We compared the full study mean with the corresponding visit mean. We developed the model after observing the series difference.\par
+
+\subhead{Statistical analysis}
+
+We compared EDB with EDA within participants who met the same coverage criterion for both exons. In a secondary analysis we averaged the two log\(_{2}\) inclusion-to-skip count ratios per exon. We repeated this comparison with and without a half-count addition. We report participant means, medians and individual values. We estimated percentile intervals from 20,000 samples drawn with replacement at the participant level. For exon ranks we enumerated all possible participant resamples (Supplementary section 4). We used exact two-sided sign tests excluding ties. The exploratory comparison by keloid history enumerated all 1,287 assignments of eight labels to 13 participants. Sample sizes came from the archived studies. All tests are nominal. The exon ranking, model and bounds on joint exon use (Supplementary section 10) are exploratory.\par
+
+\clearpage
+
+\tophead{Data availability}
+
+We reanalysed public RNA sequencing data. The early wound, burn and six-week series are available from the Gene Expression Omnibus under \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174661}{GSE174661}, \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178411}{GSE178411} and \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113619}{GSE113619}. Additional analyses used \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97615}{GSE97615}, \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137276}{GSE137276}, \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108352}{GSE108352} and BioProject \href{https://www.ncbi.nlm.nih.gov/bioproject/PRJNA905476}{PRJNA905476}. We obtained aligned junction counts and base coverage from recount3.\textsuperscript{\hyperlink{ref-20}{20}} No new participants were recruited or specimens collected. The source archive includes the values plotted in the main and supplementary figures. The original sequencing reads and gene expression matrices remain with the source repositories.\par
+
+\tophead{Code availability}
+
+The accompanying archive contains the editable manuscripts, figures and Python code to check the principal estimates against the figure data. These checks start from the supplied summaries. The archive excludes the full acquisition and processing workflow.\par
+
+\tophead{Use of computational assistance}
+
+OpenAI Codex assisted with literature retrieval, analysis code, numerical checks, figure production and manuscript drafting.\par
+
+\clearpage
+
+\FloatBarrier\tophead{References}\begingroup\small\setlength{\parskip}{2pt plus .6pt}\raggedright
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-1}{}1.\enspace To WS, Midwood KS. Plasma and cellular fibronectin: distinct and independent functions during tissue repair. \textit{Fibrogenesis Tissue Repair} \textbf{4}, 21 (2011). \href{https://doi.org/10.1186/1755-1536-4-21}{\nolinkurl{10.1186/1755-1536-4-21}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-2}{}2.\enspace Ffrench-Constant C, Van de Water L, Dvorak HF, Hynes RO. Reappearance of an embryonic pattern of fibronectin splicing during wound healing in the adult rat. \textit{J Cell Biol} \textbf{109}, 903–914 (1989). \href{https://doi.org/10.1083/jcb.109.2.903}{\nolinkurl{10.1083/jcb.109.2.903}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-3}{}3.\enspace Brown LF, Dubin D, Lavigne L, Logan B, Dvorak HF, Van de Water L. Macrophages and fibroblasts express embryonic fibronectins during cutaneous wound healing. \textit{Am J Pathol} \textbf{142}, 793–801 (1993). \href{https://pubmed.ncbi.nlm.nih.gov/8456940/}{PMID 8456940}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-4}{}4.\enspace Muro AF, Chauhan AK, Gajovic S, Iaconcig A, Porro F, Stanta G et al. Regulated splicing of the fibronectin EDA exon is essential for proper skin wound healing and normal lifespan. \textit{J Cell Biol} \textbf{162}, 149–160 (2003). \href{https://doi.org/10.1083/jcb.200212079}{\nolinkurl{10.1083/jcb.200212079}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-5}{}5.\enspace Li-Korotky HS, Hebda PA, Lo CY, Dohar JE. Age-dependent differential expression of fibronectin variants in skin and airway mucosal wounds. \textit{Arch Otolaryngol Head Neck Surg} \textbf{133}, 919–924 (2007). \href{https://doi.org/10.1001/archotol.133.9.919}{\nolinkurl{10.1001/archotol.133.9.919}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-6}{}6.\enspace Xue AM, Zhao ZQ, Shen YW. [The relationship between expression of FN in human skin injury and early injury time]. \textit{Fa Yi Xue Za Zhi} \textbf{19}, 140–142 (2003). \href{https://pubmed.ncbi.nlm.nih.gov/13677314/}{PMID 13677314}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-7}{}7.\enspace He M, Yu S, Xue AM, Shen YW, Chen L, Gu YJ et al. [Expression of EDA-fibronectin in injured human skin fibroblast and its potential application in estimation of wound healing]. \textit{Fa Yi Xue Za Zhi} \textbf{23}, 94–96 (2007). \href{https://pubmed.ncbi.nlm.nih.gov/17619451/}{PMID 17619451}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-8}{}8.\enspace Sible JC, Eriksson E, Smith SP, Smith N. Fibronectin gene expression differs in normal and abnormal human wound healing. \textit{Wound Repair Regen} \textbf{2}, 3–19 (1994). \href{https://doi.org/10.1046/j.1524-475x.1994.20104.x}{\nolinkurl{10.1046/j.1524-475x.1994.20104.x}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-9}{}9.\enspace Andrews JP, Marttala J, Macarak E, Rosenbloom J, Uitto J. Keloid Pathogenesis: Potential Role of Cellular Fibronectin with the EDA Domain. \textit{J Invest Dermatol} \textbf{135}, 1921–1924 (2015). \href{https://doi.org/10.1038/jid.2015.50}{\nolinkurl{10.1038/jid.2015.50}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-10}{}10.\enspace Kelsh RM, McKeown-Longo PJ, Clark RAF. EDA Fibronectin in Keloids Create a Vicious Cycle of Fibrotic Tumor Formation. \textit{J Invest Dermatol} \textbf{135}, 1714–1718 (2015). \href{https://doi.org/10.1038/jid.2015.155}{\nolinkurl{10.1038/jid.2015.155}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-11}{}11.\enspace Onoufriadis A, Hsu CK, Ainali C, Ung CY, Rashidghamat E, Yang HS et al. Time Series Integrative Analysis of RNA Sequencing and MicroRNA Expression Data Reveals Key Biologic Wound Healing Pathways in Keloid-Prone Individuals. \textit{J Invest Dermatol} \textbf{138}, 2690–2693 (2018). \href{https://doi.org/10.1016/j.jid.2018.05.017}{\nolinkurl{10.1016/j.jid.2018.05.017}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-12}{}12.\enspace Zhu Z, Ni S, Zhang J, Yuan Y, Bai Y, Yin X et al. Genome-wide analysis of dysregulated RNA-binding proteins and alternative splicing genes in keloid. \textit{Front Genet} \textbf{14}, 1118999 (2023). \href{https://doi.org/10.3389/fgene.2023.1118999}{\nolinkurl{10.3389/fgene.2023.1118999}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-13}{}13.\enspace Liu Z, Zhang L, Toma MA, Li D, Bian X, Pastar I et al. Integrative small and long RNA omics analysis of human healing and nonhealing wounds discovers cooperating microRNAs as therapeutic targets. \textit{Elife} \textbf{11}, e80322 (2022). \href{https://doi.org/10.7554/elife.80322}{\nolinkurl{10.7554/elife.80322}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-14}{}14.\enspace Gounder R, Schmidt S. Fn1 EDB inclusion falls after PRC2 disruption and recovers after EZH2 reconstitution in mouse embryonic stem cells. \textit{Preprint at Zenodo} (2026). \href{https://doi.org/10.5281/zenodo.25255463}{\nolinkurl{10.5281/zenodo.25255463}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-15}{}15.\enspace Weng T, Huang J, Wagner EJ, Ko J, Wu M, Wareing NE et al. Downregulation of CFIm25 amplifies dermal fibrosis through alternative polyadenylation. \textit{J Exp Med} \textbf{217}, e20181384 (2020). \href{https://doi.org/10.1084/jem.20181384}{\nolinkurl{10.1084/jem.20181384}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-16}{}16.\enspace Weng T, Ko J, Masamha CP, Xia Z, Xiang Y, Chen NY et al. Cleavage factor 25 deregulation contributes to pulmonary fibrosis through alternative polyadenylation. \textit{J Clin Invest} \textbf{129}, 1984–1999 (2019). \href{https://doi.org/10.1172/jci122106}{\nolinkurl{10.1172/jci122106}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-17}{}17.\enspace Costello M, Fleharty M, Abreu J, Farjoun Y, Ferriera S, Holmes L et al. Characterization and remediation of sample index swaps by non-redundant dual indexing on massively parallel sequencing platforms. \textit{BMC Genomics} \textbf{19}, 332 (2018). \href{https://doi.org/10.1186/s12864-018-4703-0}{\nolinkurl{10.1186/s12864-018-4703-0}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-18}{}18.\enspace Nieuwenhuis TO, Yang SY, Verma RX, Pillalamarri V, Arking DE, Rosenberg AZ et al. Consistent RNA sequencing contamination in GTEx and other data sets. \textit{Nat Commun} \textbf{11}, 1933 (2020). \href{https://doi.org/10.1038/s41467-020-15821-9}{\nolinkurl{10.1038/s41467-020-15821-9}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-19}{}19.\enspace Kakaradov B, Xiong HY, Lee LJ, Jojic N, Frey BJ. Challenges in estimating percent inclusion of alternatively spliced junctions from RNA-seq data. \textit{BMC Bioinformatics} \textbf{13 Suppl 6}, S11 (2012). \href{https://doi.org/10.1186/1471-2105-13-s6-s11}{\nolinkurl{10.1186/1471-2105-13-s6-s11}}.\par
+
+\noindent\hangindent=2.2em\hangafter=1\hypertarget{ref-20}{}20.\enspace Wilks C, Zheng SC, Chen FY, Charles R, Solomon B, Ling JP et al. recount3: summaries and queries for large-scale RNA-seq expression and splicing. \textit{Genome Biol} \textbf{22}, 323 (2021). \href{https://doi.org/10.1186/s13059-021-02533-6}{\nolinkurl{10.1186/s13059-021-02533-6}}.\par
+
+\endgroup
+
+\end{document}
